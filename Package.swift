@@ -1,6 +1,6 @@
 // swift-tools-version: 6.0
 // The attodo sync engine for Swift. Generated from swift/Package.swift in
-// todos.at at v0.3.0 (https://github.com/orta/todos.at/blob/v0.3.0/swift): change it there.
+// todos.at at v0.4.0 (https://github.com/orta/todos.at/blob/v0.4.0/swift): change it there.
 import PackageDescription
 
 let package = Package(
@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CAttodo",
-            url: "https://github.com/orta/todos.at/releases/download/v0.3.0/Attodo.xcframework.zip",
-            checksum: "2d2a35c7c8ebd0725acac435b41e646637aaca6f96244a1bf599102c5ec0012b"
+            url: "https://github.com/orta/todos.at/releases/download/v0.4.0/Attodo.xcframework.zip",
+            checksum: "f941c6da1ffe05060c2b40be9790f6c31f8c1ba141ad21513cf300cba1d7c1bf"
         ),
         .target(name: "Attodo", dependencies: ["CAttodo"]),
         .target(name: "AttodoAtproto", dependencies: ["Attodo"]),

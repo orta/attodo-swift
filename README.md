@@ -1,6 +1,6 @@
 # Attodo for Swift
 
-The attodo sync engine for Swift apps on macOS and iOS. It's the same Rust engine the crate and the npm package are, built as a C library ([`rust/attodo-ffi`](https://github.com/orta/todos.at/blob/v0.3.0/rust/attodo-ffi)) and wrapped in Swift. So a Swift app agrees with every other attodo app on what "done" or "today" means and on what each list holds.
+The attodo sync engine for Swift apps on macOS and iOS. It's the same Rust engine the crate and the npm package are, built as a C library ([`rust/attodo-ffi`](https://github.com/orta/todos.at/blob/v0.4.0/rust/attodo-ffi)) and wrapped in Swift. So a Swift app agrees with every other attodo app on what "done" or "today" means and on what each list holds.
 
 It has two libraries:
 
@@ -10,14 +10,14 @@ It has two libraries:
 ## Add it
 
 ```swift
-.package(url: "https://github.com/orta/attodo-swift", from: "0.3.0")
+.package(url: "https://github.com/orta/attodo-swift", from: "0.4.0")
 ```
 
 Or in Xcode: File › Add Package Dependencies…, with `https://github.com/orta/attodo-swift`. You don't need Rust: the engine comes already built, as an XCFramework attached to each [todos.at release](https://github.com/orta/todos.at/releases). It's a static library, so there's nothing to embed or sign, and it adds about 1 MB to an app for each architecture.
 
 Add the `Attodo` and `AttodoAtproto` products to your app's target. They need macOS 14 or iOS 17.
 
-Each todos.at release makes `attodo-swift` from [`swift/`](https://github.com/orta/todos.at/blob/v0.3.0/swift) in todos.at, at the same version. Changes and issues go to todos.at.
+Each todos.at release makes `attodo-swift` from [`swift/`](https://github.com/orta/todos.at/blob/v0.4.0/swift) in todos.at, at the same version. Changes and issues go to todos.at.
 
 ## Work on it
 
@@ -84,4 +84,4 @@ let personal = try await session.personalSpace()
 let report = try await device.sync(personal, over: session.transport)
 ```
 
-The guide in [`docs/swift.md`](https://github.com/orta/todos.at/blob/v0.3.0/docs/swift.md) covers signing in, the transport, finding the user's spaces, saving the device and when to sync.
+The guide in [`docs/swift.md`](https://github.com/orta/todos.at/blob/v0.4.0/docs/swift.md) covers signing in, the transport, finding the user's spaces, saving the device and when to sync.
